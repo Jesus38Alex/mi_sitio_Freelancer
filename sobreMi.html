@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mi</title>
+     <!--Librerias-->
+    <link rel="preload" href="./nomalize.css" as="style">
+    <link rel="stylesheet" href="./nomalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="./Imagen/favicon.png">
+    <link rel="preload" href="./style.css" as="style">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+ <header class="header_s2">
+    <div class="logo">
+        <img src="./Imagen/logo_blanco.png" alt="logo">
+    </div>
+
+    <button class="menu-btn" id="menuBtn">
+
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="30"
+             height="30"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <path d="M4 6l16 0" />
+            <path d="M4 12l16 0" />
+            <path d="M4 18l16 0" />
+
+        </svg>
+
+    </button>
+
+    <nav class="navbar" id="menu">
+        <a href="./index.html">Inicio</a>
+        <a href="#" class="activo">Sobre mi</a>
+        <a href="#">Clientes</a>
+        <a href="#">Contactos</a>
+    </nav>
+
+ </header>
+   
+    <section class="banner2">
+        
+        <div class="contenedor-banner">
+
+            <div class="foto">
+             <img src="./Imagen/fotoPerfil.png" alt="Foto">
+            </div>
+  
+            <div class="texto-banner">        
+                <h1> SOBRE MÍ</h1>
+                    <h2>Desarrollador Full Stack</h2>
+                        <p>Me apaciona crear soluciones digitales eficientes, 
+                            escalables y seguras que implusan el crecimiento de empresas y emprendedores</p>
+
+                 <a href="#">
+                    <button class="button2" name="button" type="button">CONTACTAME</button>
+                </a>
+
+             </div>
+        </div>
+        
+        </section>
+
+   <main class="contenedor2 sombra">
+
+    <!--==================== EXPERIENCIA ====================-->
+    <section class="experiencia-box">
+
+        <div class="icono-experiencia">
+            <div class="iconos">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                    <path d="M8 7a4 4 0 1 0 8 0"/>
+                    <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="texto-experiencia">
+            <h2>Mi experiencia</h2>
+
+            <p>
+                Cuento con experiencia en desarrollo web,
+                aplicaciones móviles, bases de datos e inteligencia
+                artificial. Me enfoco en crear soluciones modernas,
+                eficientes y escalables que aporten valor a empresas
+                y emprendedores.
+            </p>
+        </div>
+
+    </section>
+
+
+
+    <!--==================== SERVICIOS ====================-->
+
+    <section class="grid-servicios">
+
+        <!-- Desarrollo Web -->
+        <article class="card-servicio">
+
+            <div class="iconos">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2">
+
+                    <path d="M7 8l-4 4l4 4"/>
+                    <path d="M17 8l4 4l-4 4"/>
+                    <path d="M14 4l-4 16"/>
+                </svg>
+            </div>
+
+            <h3>Desarrollo Web</h3>
+
+            <p>
+                Diseño y desarrollo de sitios web modernos,
+                rápidos y adaptables a cualquier dispositivo.
+            </p>
+
+        </article>
+
+
+
+        <!-- Aplicaciones -->
+
+        <article class="card-servicio">
+
+            <div class="iconos">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24" height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2">
+
+                    <rect x="7" y="4" width="10" height="16" rx="2"/>
+                    <path d="M11 17h2"/>
+
+                </svg>
+
+            </div>
+
+            <h3>Aplicaciones Móviles</h3>
+
+            <p>
+                Desarrollo de aplicaciones Android e iOS
+                intuitivas, rápidas y seguras.
+            </p>
+
+        </article>
+
+
+
+        <!-- Bases de Datos -->
+
+        <article class="card-servicio">
+
+            <div class="iconos">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2">
+
+                    <ellipse cx="12" cy="5" rx="7" ry="3"/>
+                    <path d="M5 5v6c0 1.7 3.1 3 7 3s7-1.3 7-3V5"/>
+                    <path d="M5 11v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>
+
+                </svg>
+
+            </div>
+
+            <h3>Bases de Datos</h3>
+
+            <p>
+                Diseño, optimización y administración
+                de bases de datos seguras y eficientes.
+            </p>
+
+        </article>
+
+
+
+        <!-- Inteligencia Artificial -->
+
+        <article class="card-servicio">
+
+            <div class="iconos">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2">
+
+                    <circle cx="12" cy="12" r="2"/>
+                    <path d="M12 2v4"/>
+                    <path d="M12 18v4"/>
+                    <path d="M2 12h4"/>
+                    <path d="M18 12h4"/>
+                    <path d="M5 5l3 3"/>
+                    <path d="M16 16l3 3"/>
+                    <path d="M5 19l3-3"/>
+                    <path d="M16 8l3-3"/>
+
+                </svg>
+
+            </div>
+
+            <h3>Inteligencia Artificial</h3>
+
+            <p>
+                Desarrollo e integración de soluciones
+                basadas en IA para automatización,
+                análisis y productividad.
+            </p>
+
+        </article>
+
+    </section>
+
+
+
+    <!--==================== TECNOLOGÍAS ====================-->
+
+    <section class="tecnologias">
+
+        <h2>Tecnologías que utilizo</h2>
+
+        <div class="grid-tecnologias">
+
+            <div class="tech">
+                <img src="./Imagen/html5.png" alt="logoHtml5">
+                <span>HTML5</span>
+            </div>
+
+            <div class="tech">
+                <img src="./Imagen/CSS3_logo.svg.png" alt="logoCss3">
+                <span>CSS3</span>
+            </div>
+
+            <div class="tech">
+                <img src="./Imagen/js.png" alt="logoJs">
+                <span>JavaScript</span>
+            </div>
+
+            <div class="tech">
+                <img src="./Imagen/bootstrap.png" alt="logoBootstrap">
+                <span>Bootstrap</span>
+            </div>
+
+            <div class="tech">
+                <img src="./Imagen/java.png" alt="logoJava">
+                <span>Java</span>
+            </div>
+
+            <div class="tech">
+                <img src="./Imagen/cSharp.png" alt="logoCsharp">
+                <span>C#</span>
+            </div>
+
+            <div class="tech">
+                <img src="./Imagen/logoMysql.png" alt="LogoMysql">
+                <span>MySQL</span>
+            </div>
+
+            <div class="tech">
+                <img src="./Imagen/IA.png" alt="logfoIa">
+                <span>IA</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+    <footer>
+
+
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+</html>
